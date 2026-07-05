@@ -13,7 +13,6 @@ public class GameOver : MonoBehaviour
         audioSource = GetComponent<AudioSource>();
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (GameObject.FindGameObjectWithTag("Player") == null)
@@ -24,7 +23,6 @@ public class GameOver : MonoBehaviour
 
     public void Restart()
     {
-        Debug.Log("restart!");
         StartCoroutine(DoRestart());
     }
 

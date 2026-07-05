@@ -8,7 +8,6 @@ public class ScoreManager : MonoBehaviour
     private float score;
     public float scoreMultiplier;
 
-    // Update is called once per frame
     void Update()
     {
         if (GameObject.FindGameObjectWithTag("Player") != null)

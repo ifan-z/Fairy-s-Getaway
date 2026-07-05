@@ -9,16 +9,4 @@ public class VolumeControl : MonoBehaviour
     {
         audioMixer.SetFloat("Master Volume", Mathf.Log10(sliderValue) * 20);
     }
-
-    void Awake()
-    {
-        // if (backgroundMusic == null)
-        // {
-        //     backgroundMusic = this;
-        //     DontDestroyOnLoad(backgroundMusic);
-        // } else
-        // {
-        //     Destroy(gameObject);
-        // }
-    }
 }

@@ -15,7 +15,6 @@ public class CameraMovement : MonoBehaviour
         initialTime = Time.time; // For keeping track of the time of scene reloads
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (GameObject.FindGameObjectWithTag("Player") != null)

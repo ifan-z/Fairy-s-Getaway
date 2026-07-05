@@ -15,7 +15,6 @@ public class SpawnItems : MonoBehaviour
     private float radius = 0.4f;
     private float moveDist = 1f;
 
-    // Update is called once per frame
     void Update()
     {
         if (Time.time > spawnTimeObstacle && GameObject.FindGameObjectWithTag("Player") != null)

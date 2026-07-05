@@ -14,7 +14,6 @@ public class Collectible : MonoBehaviour
     private float moveDist = 1f;
     public float maxY = 1.75f;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player");
