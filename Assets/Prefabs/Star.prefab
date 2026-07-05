@@ -169,9 +169,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Collectible
   scoreController: {fileID: 0}
   score: {fileID: 0}
-  starScore: 20
+  starScore: 25
   soundEffect: {fileID: 8300000, guid: 310467695ba7847d69e318a14951326a, type: 3}
   collectAnimator: {fileID: 3738400728483647367}
+  maxY: 1.75
 --- !u!82 &970209359813807869
 AudioSource:
   m_ObjectHideFlags: 0

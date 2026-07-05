@@ -6,7 +6,7 @@ public class MainMenu : MonoBehaviour
 {
     [SerializeField] private Animator transitionAnimator;
     [SerializeField] private Animator chaseAnimator;
-    static private float transitionTime = 0.5f;
+    static private float transitionTime = 0.7f;
     private WaitForSeconds waitDelay = new WaitForSeconds(transitionTime);
     public AudioClip soundEffect; 
     private AudioSource audioSource;

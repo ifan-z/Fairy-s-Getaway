@@ -34,6 +34,19 @@ public class SpawnItems : MonoBehaviour
     {
         float randomX = Random.Range(minX, maxX);
         float randomY = Random.Range(minY, maxY);
+        Vector3 newpos = transform.position + new Vector3(randomX, randomY, 0);
+        var checkResult = Physics2D.OverlapAreaAll(newpos, new Vector2(moveDist/2, moveDist/2));
+        if (checkResult.Length != 0)
+        {
+            float randomSide = Random.Range(-1, 1);
+            if ((randomSide > 0 && newpos.y + moveDist < maxY - moveDist/2) || newpos.y - moveDist > minY + moveDist/2)
+            {
+                newpos.y += moveDist;
+            } else
+            {
+                newpos.y -= moveDist;
+            }
+        }
 
         Instantiate(obstacle, transform.position + new Vector3(randomX, randomY, 0), transform.rotation);
     }
@@ -49,10 +62,10 @@ public class SpawnItems : MonoBehaviour
             float randomSide = Random.Range(-1, 1);
             if ((randomSide > 0 && newpos.y + moveDist < maxY - radius) || newpos.y - moveDist > minY + radius)
             {
-                newpos.y = newpos.y + moveDist;
+                newpos.y += moveDist;
             } else
             {
-                newpos.y = newpos.y - moveDist;
+                newpos.y -= moveDist;
             }
         }
 
